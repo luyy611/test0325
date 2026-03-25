@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="#FFE4E1"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎉 恭喜你！"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FF69B4"
+        android:layout_marginBottom="24dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:padding="24dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="亲爱的：\n\n展信佳！\n\n当你看到这封信的时候，说明你真的非常了解我。\n\n这三个问题对我们来说都有特殊的意义，而你能全部答对，让我感到非常开心和感动。\n\n王者人物里有我的名字。\n\n谢谢你一直以来的用心和陪伴，希望我们能一起创造更多美好的回忆。\n\n永远爱你的，\n[你的名字]\n\n💕"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="8dp"/>
+    </ScrollView>
+
+</LinearLayout>
